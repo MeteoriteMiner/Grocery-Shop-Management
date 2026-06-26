@@ -1,0 +1,10 @@
+*.obj
+*.exe
+*.map
+*.lst
+*.bak
+*.~asm
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
